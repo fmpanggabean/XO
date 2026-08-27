@@ -1,3 +1,0 @@
-# README
-
-ini adalah readme
